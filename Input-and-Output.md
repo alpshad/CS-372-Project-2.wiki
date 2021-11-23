@@ -34,7 +34,7 @@ SaySame 10
 When running any SIMPLE program, you can input any number of command line arguments after the filename. In the code of your program, you can access the number of given arguments with the variable `a#` from anywhere, and each individual argument can be accessed with `a*`, where the `*` is the order of the argument, starting at 1. For example,
 <br>Command Line:
 ```
-java Translator commands.txt "Hello World, " "Sherlock Holmes"
+java Translator commands.txt "Hello World," "Sherlock Holmes"
 ```
 Code:
 ```
