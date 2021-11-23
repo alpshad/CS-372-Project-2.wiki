@@ -1,3 +1,6 @@
+# I/O
+SIMPLE supports both command line arguments and printing to the standard output. Learn more [here]().
+
 # Functions
 SIMPLE supports basic functions, which are implemented at the top of code files. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Functions#intro).
 
@@ -12,3 +15,6 @@ SIMPLE supports variables with the camelCase naming convention. Variable types a
 
 # Type System
 SIMPLE has a fully-implemented type system that supports `numeric` (`int` in java), `boolean`, and `string` types. Types are inferred from usage. Learn more [here]().
+
+# FAQ
+You can see the frequently asked questions page [here]().
