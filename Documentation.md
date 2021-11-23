@@ -1,5 +1,5 @@
 # Functions
-SIMPLE supports basic functions, which are implemented at the top of code files. Learn more [here]().
+SIMPLE supports basic functions, which are implemented at the top of code files. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Functions#intro).
 
 # Loops
 SIMPLE supports both While loops and ranged For loops. Learn more [here]().
