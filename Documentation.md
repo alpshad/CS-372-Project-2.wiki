@@ -1,0 +1,14 @@
+# Functions
+SIMPLE supports basic functions, which are implemented at the top of code files. Learn more [here]().
+
+# Loops
+SIMPLE supports both While loops and ranged For loops. Learn more [here]().
+
+# Conditionals
+SIMPLE supports nested If statements as well as non-nested If statements. Learn more [here]().
+
+# Variables
+SIMPLE supports variables with the camelCase naming convention. Variable types are inferred and dynamic. Learn more about variable assignment [here]().
+
+# Type System
+SIMPLE has a fully-implemented type system that supports `numeric` (`int` in java), `boolean`, and `string` types. Types are inferred from usage. Learn more [here]().
