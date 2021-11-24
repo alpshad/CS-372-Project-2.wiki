@@ -23,7 +23,7 @@ SIMPLE supports variables with the camelCase naming convention. Variable types a
 SIMPLE has a fully-implemented type system that supports `numeric` (`int` in java), `boolean`, and `string` types. Types are inferred from usage. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Variables).
 
 # FAQ
-You can see the frequently asked questions page [here]().
+You can see the frequently asked questions page [here](https://github.com/alpshad/CS-372-Project-2/wiki/Frequently-Asked-Questions).
 
 # Keyword Index
 All SIMPLE keywords start with a capital letter. You can see a list of all usable keywords [here]().
