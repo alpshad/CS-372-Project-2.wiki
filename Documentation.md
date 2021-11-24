@@ -1,6 +1,12 @@
 # I/O
 SIMPLE supports both command line arguments and printing to the standard output. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Input-and-Output).
 
+# Comments
+SIMPLE supports single line comments with `//`.
+
+# Operators
+SIMPLE supports a variety of mathematical and boolean operators. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Operators).
+
 # Functions
 SIMPLE supports basic functions, which are implemented at the top of code files. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Functions#intro).
 
