@@ -24,3 +24,6 @@ SIMPLE has a fully-implemented type system that supports `numeric` (`int` in jav
 
 # FAQ
 You can see the frequently asked questions page [here]().
+
+# Keyword Index
+All SIMPLE keywords start with a capital letter. You can see a list of all usable keywords [here]().
