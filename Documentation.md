@@ -8,7 +8,7 @@ SIMPLE supports basic functions, which are implemented at the top of code files.
 SIMPLE supports both While loops and ranged For loops. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Loops).
 
 # Conditionals
-SIMPLE supports nested If statements as well as non-nested If statements. Learn more [here]().
+SIMPLE supports nested If statements as well as non-nested If statements. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Conditionals).
 
 # Variables
 SIMPLE supports variables with the camelCase naming convention. Variable types are inferred and dynamic. Learn more about variable assignment [here]().
