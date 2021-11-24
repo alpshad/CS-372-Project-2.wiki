@@ -1,5 +1,5 @@
 # I/O
-SIMPLE supports both command line arguments and printing to the standard output. Learn more [here]().
+SIMPLE supports both command line arguments and printing to the standard output. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Input-and-Output).
 
 # Functions
 SIMPLE supports basic functions, which are implemented at the top of code files. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Functions#intro).
