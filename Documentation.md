@@ -17,7 +17,7 @@ SIMPLE supports both While loops and ranged For loops. Learn more [here](https:/
 SIMPLE supports nested If statements as well as non-nested If statements. Learn more [here](https://github.com/alpshad/CS-372-Project-2/wiki/Conditionals).
 
 # Variables
-SIMPLE supports variables with the camelCase naming convention. Variable types are inferred and dynamic. Learn more about variable assignment [here]().
+SIMPLE supports variables with the camelCase naming convention. Variable types are inferred and dynamic. Learn more about variable assignment [here](https://github.com/alpshad/CS-372-Project-2/wiki/Variables).
 
 # Type System
 SIMPLE has a fully-implemented type system that supports `numeric` (`int` in java), `boolean`, and `string` types. Types are inferred from usage. Learn more [here]().
